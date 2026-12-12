@@ -10,7 +10,7 @@
  "mechanic_correspondence": "sub-pixel acceleration + collision interrupt is the run-and-gun speed feel",
  "market_trigger": "run-and-gun",
  "trend": "run-and-gun",
- "sha256": "6fec382e6f59c7904d273f623e3b719285bf18f8163dc92cd037cd5baaa8d773",
+ "sha256": "7de9c169c68c1b99dc521d3801736fe16d6f22245d5599c8764dc482ed3840a8",
  "bytes": 65536,
  "instructions": 973,
  "ip_seed": "6b1d76409f994520dda9ab5b",
@@ -27,5 +27,7 @@
  "level_plan_custom": true,
  "tagline": "Press Start to suffer again.",
  "brand": "UNSAVED CHANGES",
- "provenance": "PASS"
+ "provenance": "PASS",
+ "boot": "PASS",
+ "header_fix": "logo stamped at 0x04..0x9F (BIOS boot gate)"
 }
