@@ -1,0 +1,31 @@
+{
+ "game_name": "DEBT VALLEY_G4",
+ "working_title": "DEBT VALLEY_G4",
+ "title": "DEBT VALLEY_G4",
+ "reality": "g4",
+ "seed": "g4",
+ "genre": "quirky RPG",
+ "spec": "collection_obsession",
+ "mechanism": "bitfield flag tables + entity data-link arrays",
+ "mechanic_correspondence": "32-bit flag bitfield + entity data-link is quest state",
+ "market_trigger": "quirky RPG",
+ "trend": "quirky RPG",
+ "sha256": "3acb81ceb7f2bed91e6d20f7b05a32b3ceedae4305cc8504239a0e24eb63ea5f",
+ "bytes": 65536,
+ "instructions": 973,
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "game_overs": 0,
+ "suicide_frame": 33,
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true,
+ "tagline": "This is the third time we've tried this. The castle is tired.",
+ "brand": "UNSAVED CHANGES",
+ "provenance": "PASS"
+}
