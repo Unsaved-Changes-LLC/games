@@ -1,14 +1,16 @@
 {
  "reality": "variant-8",
- "sha256": "cc568d4e51fa79712314b0fe1be748f39d0f88b58c6f2b0fafb12f05f14fbd9c",
+ "sha256": "d142b8fe12ed3e223ed5e378d0978f8e8cbec8a5b6dac61ffe2189cf12c23fa0",
  "bytes": 65536,
- "instructions": 974,
+ "instructions": 1000,
  "trend": "psychological horror",
  "spec": "psychological_horror",
  "mechanism": "spawn progression + narrowed sweep band",
  "seed": "variant-8",
+ "spec_declared": null,
+ "spec_applied": [],
  "repair": {
-  "tries": 2,
-  "repaired": true
+  "tries": 1,
+  "repaired": false
  }
 }
