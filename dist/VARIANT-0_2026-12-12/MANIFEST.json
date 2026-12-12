@@ -1,6 +1,6 @@
 {
  "reality": "variant-0",
- "sha256": "b07657288ba38f821d334d4c80c6af6a1aff9274cb7a56c84c9e57e26e72d5bb",
+ "sha256": "6c56f0aec3e695c437a1fb67272aa6b4839773559901f005876d63680af9afd9",
  "bytes": 65536,
  "instructions": 1000,
  "trend": "psychological horror",
@@ -12,5 +12,7 @@
  "repair": {
   "tries": 1,
   "repaired": false
- }
+ },
+ "boot": "PASS",
+ "header_fix": "logo stamped at 0x04..0x9F (BIOS boot gate)"
 }
