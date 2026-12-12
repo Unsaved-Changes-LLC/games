@@ -1,0 +1,14 @@
+{
+ "reality": "variant-5",
+ "sha256": "d84a4110ea0512ca077c7d702c4c0ce48a7bfe14218b348aa7e2fbf26ecb03b7",
+ "bytes": 65536,
+ "instructions": 973,
+ "trend": "psychological horror",
+ "spec": "psychological_horror",
+ "mechanism": "spawn progression + narrowed sweep band",
+ "seed": "variant-5",
+ "repair": {
+  "tries": 1,
+  "repaired": false
+ }
+}
