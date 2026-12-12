@@ -15,7 +15,7 @@ offsets or the tests.
 | mechanism | palette-cycling flicker + randomised OBJ positions |
 | sha256 | `64a1de6312cd8aa59d46f2faaf52f7bd6f874d4deea9b49f3b9cb09a943dc8cb` |
 | bytes | 65536 |
-| instructions/frame | 970 |
+| instructions/frame | 638 |
 | variant seal | `None` |
 | sentry verdict | REJECTED |
 | game overs (6 seeds x 800 frames) | None |
