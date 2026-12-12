@@ -1,0 +1,55 @@
+{
+ "game_name": "BETA FEE",
+ "title": "BETA FEE",
+ "reality": "beta fee-3",
+ "seed": "3",
+ "trope": "prophecy",
+ "mutation": "corporate memo",
+ "premise": "The ancient prophecy arrives as a badly formatted internal email with a misaligned table and a reply-all chain nobody can leave.",
+ "easter_egg": "NO REFUNDS ON AURA",
+ "framing": "LOST GBA PROTOTYPE",
+ "acts": [
+  {
+   "act": 0,
+   "name": "THE STANDARD LIAR",
+   "beat": "present the premise straight: The ancient prophecy arrives as a badly formatted internal email with a misaligned table and a reply-all chain nobody can leave."
+  },
+  {
+   "act": 1,
+   "name": "THE CRACKS",
+   "beat": "the fiction frays: corporate memo"
+  },
+  {
+   "act": 2,
+   "name": "THE COLLAPSE",
+   "beat": "NO REFUNDS ON AURA"
+  }
+ ],
+ "sha256": "174ca871a2326e0e6699bfb19b646027734cf0be1ca7debe57d069facab7d56d",
+ "bytes": 65536,
+ "instructions": 970,
+ "spec": "prophecy",
+ "mechanism": "mode-0 tile map + OBJ layer + flag-gated entity links",
+ "market_trigger": "Prophecy",
+ "trend": "prophecy",
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "sentinel": {
+  "sentinel": "PASS",
+  "seeds": 6,
+  "game_overs": 6,
+  "frames": 800,
+  "stray_faults": 0,
+  "max_state": 2,
+  "failure_rate": 1.0
+ },
+ "variant_seal": "5b6df0ba5edb0d44bbc4c5d711d1908ca1fd8e7c5c91dbbfc24a3247a7d559db",
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true
+}
