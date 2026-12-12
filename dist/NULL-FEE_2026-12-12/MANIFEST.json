@@ -1,0 +1,55 @@
+{
+ "game_name": "NULL FEE",
+ "title": "NULL FEE",
+ "reality": "null fee-2",
+ "seed": "2",
+ "trope": "prophecy",
+ "mutation": "corporate memo",
+ "premise": "The ancient prophecy arrives as a badly formatted internal email with a misaligned table and a reply-all chain nobody can leave.",
+ "easter_egg": "RENT FREE IN ROM",
+ "framing": "LOST GBA PROTOTYPE",
+ "acts": [
+  {
+   "act": 0,
+   "name": "THE STANDARD LIAR",
+   "beat": "present the premise straight: The ancient prophecy arrives as a badly formatted internal email with a misaligned table and a reply-all chain nobody can leave."
+  },
+  {
+   "act": 1,
+   "name": "THE CRACKS",
+   "beat": "the fiction frays: corporate memo"
+  },
+  {
+   "act": 2,
+   "name": "THE COLLAPSE",
+   "beat": "RENT FREE IN ROM"
+  }
+ ],
+ "sha256": "51f4c06ee93cdbd8e6451800cbcc4474ade45297420229f94a86eabaaee261d1",
+ "bytes": 65536,
+ "instructions": 970,
+ "spec": "prophecy",
+ "mechanism": "mode-0 tile map + OBJ layer + flag-gated entity links",
+ "market_trigger": "Prophecy",
+ "trend": "prophecy",
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "sentinel": {
+  "sentinel": "PASS",
+  "seeds": 6,
+  "game_overs": 6,
+  "frames": 800,
+  "stray_faults": 0,
+  "max_state": 2,
+  "failure_rate": 1.0
+ },
+ "variant_seal": "0fbd56ca60b4ac84106ed8510645e1692b13a9093f518146edc1c5ed042ff46a",
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true
+}
