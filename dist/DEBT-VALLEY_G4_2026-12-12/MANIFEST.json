@@ -10,7 +10,7 @@
  "mechanic_correspondence": "32-bit flag bitfield + entity data-link is quest state",
  "market_trigger": "quirky RPG",
  "trend": "quirky RPG",
- "sha256": "3acb81ceb7f2bed91e6d20f7b05a32b3ceedae4305cc8504239a0e24eb63ea5f",
+ "sha256": "be4ecf3d52e30d8a409df48022e0362cf8c901c461c6d996db2d4452d8452cae",
  "bytes": 65536,
  "instructions": 973,
  "ip_seed": "6b1d76409f994520dda9ab5b",
@@ -27,5 +27,7 @@
  "level_plan_custom": true,
  "tagline": "This is the third time we've tried this. The castle is tired.",
  "brand": "UNSAVED CHANGES",
- "provenance": "PASS"
+ "provenance": "PASS",
+ "boot": "PASS",
+ "header_fix": "logo stamped at 0x04..0x9F (BIOS boot gate)"
 }
