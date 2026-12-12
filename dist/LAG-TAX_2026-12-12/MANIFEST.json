@@ -1,0 +1,55 @@
+{
+ "game_name": "LAG TAX",
+ "title": "LAG TAX",
+ "reality": "lag tax-1",
+ "seed": "1",
+ "trope": "save_the_world",
+ "mutation": "stakeholder alignment",
+ "premise": "The world ends unless four departments agree on a definition of 'world' by end of quarter.",
+ "easter_egg": "TOUCH GRASS TO SAVE",
+ "framing": "DEVELOPER CUT",
+ "acts": [
+  {
+   "act": 0,
+   "name": "THE STANDARD LIAR",
+   "beat": "present the premise straight: The world ends unless four departments agree on a definition of 'world' by end of quarter."
+  },
+  {
+   "act": 1,
+   "name": "THE CRACKS",
+   "beat": "the fiction frays: stakeholder alignment"
+  },
+  {
+   "act": 2,
+   "name": "THE COLLAPSE",
+   "beat": "TOUCH GRASS TO SAVE"
+  }
+ ],
+ "sha256": "55e2728693749596ae74e38de8d2a74653feaa73890ff39cd21f4abe28210d2f",
+ "bytes": 65536,
+ "instructions": 970,
+ "spec": "save_the_world",
+ "mechanism": "mode-0 tile map + OBJ layer + flag-gated entity links",
+ "market_trigger": "Save The World",
+ "trend": "save_the_world",
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "sentinel": {
+  "sentinel": "PASS",
+  "seeds": 6,
+  "game_overs": 6,
+  "frames": 800,
+  "stray_faults": 0,
+  "max_state": 2,
+  "failure_rate": 1.0
+ },
+ "variant_seal": "47b691c650bb30e6da7b02df2aecb53b175bd112005873e344ec6306f745db51",
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true
+}
