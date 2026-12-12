@@ -1,0 +1,31 @@
+{
+ "game_name": "SPRAY AND PRAY_G3",
+ "working_title": "SPRAY AND PRAY_G3",
+ "title": "SPRAY AND PRAY_G3",
+ "reality": "g3",
+ "seed": "g3",
+ "genre": "run-and-gun",
+ "spec": "high_stakes_speed",
+ "mechanism": "sub-pixel acceleration coefficients + screen-shake interrupt",
+ "mechanic_correspondence": "sub-pixel acceleration + collision interrupt is the run-and-gun speed feel",
+ "market_trigger": "run-and-gun",
+ "trend": "run-and-gun",
+ "sha256": "6fec382e6f59c7904d273f623e3b719285bf18f8163dc92cd037cd5baaa8d773",
+ "bytes": 65536,
+ "instructions": 973,
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "game_overs": 0,
+ "suicide_frame": 162,
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true,
+ "tagline": "Press Start to suffer again.",
+ "brand": "UNSAVED CHANGES",
+ "provenance": "PASS"
+}
