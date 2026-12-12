@@ -1,4 +1,4 @@
-# variant-4-396d049c
+# variant-4-a165699b
 
 Generated cartridge, certified by the LULZ-SENTRY pipeline and committed by
 `investarch/games_publish.py`. No human touched the offsets or the tests.
@@ -8,7 +8,7 @@ Generated cartridge, certified by the LULZ-SENTRY pipeline and committed by
 | trend | psychological horror |
 | mechanic spec | psychological_horror |
 | mechanism | spawn progression + narrowed sweep band |
-| sha256 | `396d049c92b659d9c28bab0bb76a8b6c42771be04d433556d5cbe8873c6e17c5` |
+| sha256 | `a165699bb8983d2f6ad83ecdffeadc87ba948977759eea34db1ab08b4adeeaac` |
 | bytes | 65536 |
 | instructions | 1000 |
 | victory frame | None |
