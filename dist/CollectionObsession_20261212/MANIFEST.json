@@ -1,0 +1,27 @@
+{
+ "game": "CollectionObsession_20261212",
+ "ipseed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "market_trigger": "BioShock: Legacy Collection",
+ "spec": "collection_obsession",
+ "mechanism": "bitfield flag tables + entity data-link arrays",
+ "market_source": "steam_top_sellers",
+ "sha256": "92f1a4cc3d8448a0a8716b2f43186370a0a99f1154076c5b96b758a0ba22f99a",
+ "bytes": 65536,
+ "instructions": 970,
+ "seal": {
+  "seal": "VERIFIED",
+  "sha256": "92f1a4cc3d8448a0a8716b2f43186370a0a99f1154076c5b96b758a0ba22f99a",
+  "instructions": 970,
+  "budget": 970,
+  "headroom": 0
+ },
+ "sentinel": {
+  "sentinel": "PASS",
+  "seeds": 6,
+  "game_overs": 6,
+  "stray_faults": 0,
+  "max_state": 2
+ },
+ "built_at": "2026-12-12T17:23:51+00:00"
+}
