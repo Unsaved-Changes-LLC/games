@@ -1,7 +1,7 @@
 {
  "game_name": "LULZ-GENESIS",
  "reality": "LULZ-GENESIS",
- "sha256": "92f1a4cc3d8448a0a8716b2f43186370a0a99f1154076c5b96b758a0ba22f99a",
+ "sha256": "d1419888c6ce8cc9e5a8df7728d64d527714d4de8275e0221779be826873512e",
  "bytes": 65536,
  "instructions": 970,
  "verdict": "SHIPPABLE",
@@ -11,5 +11,7 @@
  "spec": "high_stakes_speed",
  "trend": "retro action",
  "mechanism": "spawn progression + narrowed sweep band",
- "build_date": "2026-12-12"
+ "build_date": "2026-12-12",
+ "boot": "PASS",
+ "header_fix": "logo stamped at 0x04..0x9F (BIOS boot gate)"
 }
