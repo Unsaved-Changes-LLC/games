@@ -1,0 +1,55 @@
+{
+ "game_name": "PRAY FEE",
+ "title": "PRAY FEE",
+ "reality": "pray fee-4",
+ "seed": "4",
+ "trope": "magic_sword",
+ "mutation": "beta-tested prototype",
+ "premise": "The legendary weapon is an unreleased build. It lags, duplicates damage on a desync and occasionally shows a server error mid-swing.",
+ "easter_egg": "SKILL ISSUE SIR",
+ "framing": "LOST GBA PROTOTYPE",
+ "acts": [
+  {
+   "act": 0,
+   "name": "THE STANDARD LIAR",
+   "beat": "present the premise straight: The legendary weapon is an unreleased build. It lags, duplicates damage on a desync and occasionally shows a server error mid-swing."
+  },
+  {
+   "act": 1,
+   "name": "THE CRACKS",
+   "beat": "the fiction frays: beta-tested prototype"
+  },
+  {
+   "act": 2,
+   "name": "THE COLLAPSE",
+   "beat": "SKILL ISSUE SIR"
+  }
+ ],
+ "sha256": "9c3be3f95647701ed4721d4d7facb6c02145230f7e0adff611995dd991e0e9c7",
+ "bytes": 65536,
+ "instructions": 970,
+ "spec": "magic_sword",
+ "mechanism": "mode-0 tile map + OBJ layer + flag-gated entity links",
+ "market_trigger": "Magic Sword",
+ "trend": "magic_sword",
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "sentinel": {
+  "sentinel": "PASS",
+  "seeds": 6,
+  "game_overs": 6,
+  "frames": 800,
+  "stray_faults": 0,
+  "max_state": 2,
+  "failure_rate": 1.0
+ },
+ "variant_seal": "80ea5e9eb5a4e1d901c2e6f29312239ff42883f1bb0dd1d71e5537148abb5065",
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true
+}
