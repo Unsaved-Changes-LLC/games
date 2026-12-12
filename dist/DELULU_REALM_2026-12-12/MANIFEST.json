@@ -1,0 +1,36 @@
+{
+ "trend": "psychological horror",
+ "spec": "psychological_horror",
+ "mechanism": "palette-cycling flicker + randomised OBJ positions",
+ "sha256": "64a1de6312cd8aa59d46f2faaf52f7bd6f874d4deea9b49f3b9cb09a943dc8cb",
+ "bytes": 65536,
+ "instructions": 970,
+ "victory_frame": 311,
+ "flags": 7,
+ "edge_seeds": 4,
+ "edge_game_overs": 0,
+ "mechanic_verdict": "CERTIFIED",
+ "mechanic_evidence": 4,
+ "linker": "7/7",
+ "verdict": "REJECTED",
+ "reasons": [
+  "TOO_EASY: 0 game over(s) across 4 seeds, minimum 1: the ROM cannot be lost, so widen the sweep band before shipping"
+ ],
+ "feedback": {
+  "stage": "SCAN",
+  "action": "adjust the spec knobs and rebuild"
+ },
+ "reality": "DELULU_REALM",
+ "seed": "variant-3",
+ "selection": {
+  "player_style": "hoarder",
+  "game_style": "endless_runner",
+  "rule_set": "escalating",
+  "lulz_flavor": "absurdist"
+ },
+ "publish": {
+  "verdict": "WITHHELD",
+  "reason": "not shippable"
+ },
+ "elapsed_s": 4.5
+}
