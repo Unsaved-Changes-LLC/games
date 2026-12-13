@@ -1,0 +1,55 @@
+{
+ "game_name": "VALLEY",
+ "title": "VALLEY",
+ "reality": "valley-debt-valley",
+ "seed": "debt-valley",
+ "trope": "chosen_one",
+ "mutation": "the reluctant/negotiated one",
+ "premise": "The protagonist is contractually obligated but would rather subcontract the prophecy to a cheaper vendor and keep the margin.",
+ "easter_egg": "IT WAS ALL A DREAM",
+ "framing": "LOST GBA PROTOTYPE",
+ "acts": [
+  {
+   "act": 0,
+   "name": "THE STANDARD LIAR",
+   "beat": "present the premise straight: The protagonist is contractually obligated but would rather subcontract the prophecy to a cheaper vendor and keep the margin."
+  },
+  {
+   "act": 1,
+   "name": "THE CRACKS",
+   "beat": "the fiction frays: the reluctant/negotiated one"
+  },
+  {
+   "act": 2,
+   "name": "THE COLLAPSE",
+   "beat": "IT WAS ALL A DREAM"
+  }
+ ],
+ "sha256": "2d2f1beeaaa5ce090b99e19f928f96fa5ca7338e4866caf2a787c8208380b633",
+ "bytes": 65536,
+ "instructions": 638,
+ "spec": "chosen_one",
+ "mechanism": "mode-0 tile map + OBJ layer + flag-gated entity links",
+ "market_trigger": "Chosen One",
+ "trend": "chosen_one",
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "sentinel": {
+  "sentinel": "PASS",
+  "seeds": 6,
+  "game_overs": 6,
+  "frames": 800,
+  "stray_faults": 0,
+  "max_state": 2,
+  "failure_rate": 1.0
+ },
+ "variant_seal": "8f47a74ccd90ea160a9e7ecf4ab968b93507dcda36215d7ba3010422a6f509e4",
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true
+}
