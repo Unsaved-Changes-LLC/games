@@ -1,0 +1,55 @@
+{
+ "game_name": "CLOCKED",
+ "title": "CLOCKED",
+ "reality": "clocked-clocked-out",
+ "seed": "clocked-out",
+ "trope": "prophecy",
+ "mutation": "corporate memo",
+ "premise": "The ancient prophecy arrives as a badly formatted internal email with a misaligned table and a reply-all chain nobody can leave.",
+ "easter_egg": "IT WAS ALL A DREAM",
+ "framing": "LANDFILL RECOVERY",
+ "acts": [
+  {
+   "act": 0,
+   "name": "THE STANDARD LIAR",
+   "beat": "present the premise straight: The ancient prophecy arrives as a badly formatted internal email with a misaligned table and a reply-all chain nobody can leave."
+  },
+  {
+   "act": 1,
+   "name": "THE CRACKS",
+   "beat": "the fiction frays: corporate memo"
+  },
+  {
+   "act": 2,
+   "name": "THE COLLAPSE",
+   "beat": "IT WAS ALL A DREAM"
+  }
+ ],
+ "sha256": "442fb8641540a24acaca7baa05037073e20a7b025d73a805e62bf1c42e635672",
+ "bytes": 65536,
+ "instructions": 638,
+ "spec": "prophecy",
+ "mechanism": "mode-0 tile map + OBJ layer + flag-gated entity links",
+ "market_trigger": "Prophecy",
+ "trend": "prophecy",
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "sentinel": {
+  "sentinel": "PASS",
+  "seeds": 6,
+  "game_overs": 6,
+  "frames": 800,
+  "stray_faults": 0,
+  "max_state": 2,
+  "failure_rate": 1.0
+ },
+ "variant_seal": "ece5415b97119f329ebdd1d16116a9c4c4802bc01871ead84b60809a700094ed",
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true
+}
