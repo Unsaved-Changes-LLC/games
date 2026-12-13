@@ -1,37 +1,37 @@
 {
  "game_name": "GRIND",
  "title": "GRIND",
- "reality": "grind-debt-valley",
- "seed": "debt-valley",
- "trope": "chosen_one",
- "mutation": "the reluctant/negotiated one",
- "premise": "The protagonist is contractually obligated but would rather subcontract the prophecy to a cheaper vendor and keep the margin.",
- "easter_egg": "IT WAS ALL A DREAM",
+ "reality": "grind-candlelit-grind",
+ "seed": "candlelit-grind",
+ "trope": "magic_sword",
+ "mutation": "beta-tested prototype",
+ "premise": "The legendary weapon is an unreleased build. It lags, duplicates damage on a desync and occasionally shows a server error mid-swing.",
+ "easter_egg": "NO REFUNDS ON AURA",
  "framing": "LOST GBA PROTOTYPE",
  "acts": [
   {
    "act": 0,
    "name": "THE STANDARD LIAR",
-   "beat": "present the premise straight: The protagonist is contractually obligated but would rather subcontract the prophecy to a cheaper vendor and keep the margin."
+   "beat": "present the premise straight: The legendary weapon is an unreleased build. It lags, duplicates damage on a desync and occasionally shows a server error mid-swing."
   },
   {
    "act": 1,
    "name": "THE CRACKS",
-   "beat": "the fiction frays: the reluctant/negotiated one"
+   "beat": "the fiction frays: beta-tested prototype"
   },
   {
    "act": 2,
    "name": "THE COLLAPSE",
-   "beat": "IT WAS ALL A DREAM"
+   "beat": "NO REFUNDS ON AURA"
   }
  ],
- "sha256": "7e134590561acd77665811b67575ff1fe0a91873d2afcfa8915a787cd39ea36f",
+ "sha256": "ed5f594ecfc70b0d3be61d1e18049365e46cad426c2eb683be922eb138e26d9e",
  "bytes": 65536,
  "instructions": 638,
- "spec": "chosen_one",
+ "spec": "magic_sword",
  "mechanism": "mode-0 tile map + OBJ layer + flag-gated entity links",
- "market_trigger": "Chosen One",
- "trend": "chosen_one",
+ "market_trigger": "Magic Sword",
+ "trend": "magic_sword",
  "ip_seed": "6b1d76409f994520dda9ab5b",
  "tier": 4.0,
  "verdict": "SHIPPABLE",
@@ -44,7 +44,7 @@
   "max_state": 2,
   "failure_rate": 1.0
  },
- "variant_seal": "e0327ead2a796dd4e4f7b7a598925615242dd4584412d468e26ad473dd11a804",
+ "variant_seal": "135607bb7a5c6c4e50d944358d8155128a8213912e46fdece3991e6268f1a964",
  "asset_provenance": [
   "generated"
  ],
