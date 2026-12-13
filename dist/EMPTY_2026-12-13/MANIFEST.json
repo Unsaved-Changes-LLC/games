@@ -1,0 +1,55 @@
+{
+ "game_name": "EMPTY",
+ "title": "EMPTY",
+ "reality": "empty-empty-void",
+ "seed": "empty-void",
+ "trope": "dark_lord_army",
+ "mutation": "onboarding pipeline",
+ "premise": "The legions are new hires in week one. They are not evil, they are unbadged, and they will ask you where the wiki is.",
+ "easter_egg": "TOUCH GRASS TO SAVE",
+ "framing": "DEVELOPER CUT",
+ "acts": [
+  {
+   "act": 0,
+   "name": "THE STANDARD LIAR",
+   "beat": "present the premise straight: The legions are new hires in week one. They are not evil, they are unbadged, and they will ask you where the wiki is."
+  },
+  {
+   "act": 1,
+   "name": "THE CRACKS",
+   "beat": "the fiction frays: onboarding pipeline"
+  },
+  {
+   "act": 2,
+   "name": "THE COLLAPSE",
+   "beat": "TOUCH GRASS TO SAVE"
+  }
+ ],
+ "sha256": "38960c26f27eedeb23d306ef092aee946f3cd0050e5563d47cc5d906e7c484c6",
+ "bytes": 65536,
+ "instructions": 638,
+ "spec": "dark_lord_army",
+ "mechanism": "mode-0 tile map + OBJ layer + flag-gated entity links",
+ "market_trigger": "Dark Lord Army",
+ "trend": "dark_lord_army",
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "sentinel": {
+  "sentinel": "PASS",
+  "seeds": 6,
+  "game_overs": 6,
+  "frames": 800,
+  "stray_faults": 0,
+  "max_state": 2,
+  "failure_rate": 1.0
+ },
+ "variant_seal": "6ff751bc4612e8afd40ec85efabcb39b1caab88029baf7795fbb7d0510b754f8",
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true
+}
