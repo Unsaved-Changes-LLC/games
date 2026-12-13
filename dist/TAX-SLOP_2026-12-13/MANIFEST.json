@@ -1,0 +1,55 @@
+{
+ "game_name": "TAX SLOP",
+ "title": "TAX SLOP",
+ "reality": "tax slop-empty-void",
+ "seed": "empty-void",
+ "trope": "dark_lord_army",
+ "mutation": "onboarding pipeline",
+ "premise": "The legions are new hires in week one. They are not evil, they are unbadged, and they will ask you where the wiki is.",
+ "easter_egg": "TOUCH GRASS TO SAVE",
+ "framing": "DEVELOPER CUT",
+ "acts": [
+  {
+   "act": 0,
+   "name": "THE STANDARD LIAR",
+   "beat": "present the premise straight: The legions are new hires in week one. They are not evil, they are unbadged, and they will ask you where the wiki is."
+  },
+  {
+   "act": 1,
+   "name": "THE CRACKS",
+   "beat": "the fiction frays: onboarding pipeline"
+  },
+  {
+   "act": 2,
+   "name": "THE COLLAPSE",
+   "beat": "TOUCH GRASS TO SAVE"
+  }
+ ],
+ "sha256": "0b21796c456c769fb3807c1db70dd47a51c78a28cd5505623d50e94779da3e3e",
+ "bytes": 65536,
+ "instructions": 638,
+ "spec": "dark_lord_army",
+ "mechanism": "mode-0 tile map + OBJ layer + flag-gated entity links",
+ "market_trigger": "Dark Lord Army",
+ "trend": "dark_lord_army",
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "sentinel": {
+  "sentinel": "PASS",
+  "seeds": 6,
+  "game_overs": 6,
+  "frames": 800,
+  "stray_faults": 0,
+  "max_state": 2,
+  "failure_rate": 1.0
+ },
+ "variant_seal": "ef1f838a2586dacb4d74fe9a084921967f7f9b5e4c5f701aa251d2224f258b4c",
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true
+}
