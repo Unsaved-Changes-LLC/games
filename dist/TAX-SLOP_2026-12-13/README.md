@@ -1,4 +1,4 @@
-# tax-slop-empty-void-0b21796c
+# tax-slop-spray-and-pray-9eb59d9b
 
 **DEVELOPER CUT** - a machine-generated
 cartridge from the LULZ-GENESIS MemeSynthesizer, certified by the LULZ-SENTRY
@@ -7,16 +7,16 @@ offsets or the tests.
 
 | field | value |
 | --- | --- |
-| sincere trope | dark_lord_army |
-| mutation | onboarding pipeline |
-| premise | The legions are new hires in week one. They are not evil, they are unbadged, and they will ask you where the wiki is. |
-| market trigger | Dark Lord Army |
-| mechanic spec | dark_lord_army |
+| sincere trope | evil_emperor |
+| mutation | the micromanager |
+| premise | The antagonist does not conquer. They audit. They win by requesting documentation of your inventory and disputing your workflow. |
+| market trigger | Evil Emperor |
+| mechanic spec | evil_emperor |
 | mechanism | mode-0 tile map + OBJ layer + flag-gated entity links |
-| sha256 | `0b21796c456c769fb3807c1db70dd47a51c78a28cd5505623d50e94779da3e3e` |
+| sha256 | `9eb59d9b33997fdcdb33ce50d21df1eb8128a15e232d6e26e7dcb3d106981011` |
 | bytes | 65536 |
 | instructions/frame | 638 |
-| variant seal | `ef1f838a2586dacb4d74fe9a084921967f7f9b5e4c5f701aa251d2224f258b4c` |
+| variant seal | `c5e8670154058f9e42f8456a8cc4f0edf8e924d101417ce3da2a132c29c9b7cb` |
 | sentry verdict | SHIPPABLE |
 | game overs (6 seeds x 800 frames) | 6 |
 
