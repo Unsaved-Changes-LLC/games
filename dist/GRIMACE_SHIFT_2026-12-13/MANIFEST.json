@@ -1,0 +1,30 @@
+{
+ "trend": "racing",
+ "spec": "high_stakes_speed",
+ "mechanism": "sub-pixel acceleration coefficients + screen-shake interrupt",
+ "sha256": "68e60a1cade82bd04b92ca4042340893eb8859694c93e19994a98d5392f263e2",
+ "bytes": 65536,
+ "instructions": 659,
+ "victory_frame": 845,
+ "flags": 7,
+ "edge_seeds": 4,
+ "edge_game_overs": 0,
+ "mechanic_verdict": "CERTIFIED",
+ "mechanic_evidence": 1.25,
+ "linker": "7/7",
+ "verdict": "PROVISIONAL",
+ "tier": "PROVISIONAL",
+ "reasons": [],
+ "soft_reasons": [
+  "TOO_EASY: 0 game over(s) across 4 seeds, minimum 1: the ROM cannot be lost, so widen the sweep band before shipping"
+ ],
+ "feedback": null,
+ "reality": "GRIMACE_SHIFT",
+ "seed": "variant-0",
+ "selection": {
+  "player_style": "rushdown",
+  "game_style": "maze_dash",
+  "rule_set": "sudden_death",
+  "lulz_flavor": "wholesome_chaos"
+ }
+}
