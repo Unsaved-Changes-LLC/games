@@ -1,4 +1,4 @@
-# grind-debt-valley-7e134590
+# grind-candlelit-grind-ed5f594e
 
 **LOST GBA PROTOTYPE** - a machine-generated
 cartridge from the LULZ-GENESIS MemeSynthesizer, certified by the LULZ-SENTRY
@@ -7,16 +7,16 @@ offsets or the tests.
 
 | field | value |
 | --- | --- |
-| sincere trope | chosen_one |
-| mutation | the reluctant/negotiated one |
-| premise | The protagonist is contractually obligated but would rather subcontract the prophecy to a cheaper vendor and keep the margin. |
-| market trigger | Chosen One |
-| mechanic spec | chosen_one |
+| sincere trope | magic_sword |
+| mutation | beta-tested prototype |
+| premise | The legendary weapon is an unreleased build. It lags, duplicates damage on a desync and occasionally shows a server error mid-swing. |
+| market trigger | Magic Sword |
+| mechanic spec | magic_sword |
 | mechanism | mode-0 tile map + OBJ layer + flag-gated entity links |
-| sha256 | `7e134590561acd77665811b67575ff1fe0a91873d2afcfa8915a787cd39ea36f` |
+| sha256 | `ed5f594ecfc70b0d3be61d1e18049365e46cad426c2eb683be922eb138e26d9e` |
 | bytes | 65536 |
 | instructions/frame | 638 |
-| variant seal | `e0327ead2a796dd4e4f7b7a598925615242dd4584412d468e26ad473dd11a804` |
+| variant seal | `135607bb7a5c6c4e50d944358d8155128a8213912e46fdece3991e6268f1a964` |
 | sentry verdict | SHIPPABLE |
 | game overs (6 seeds x 800 frames) | 6 |
 
@@ -30,7 +30,7 @@ single ROM byte was built.
 
 ## Easter egg
 
-Dialogue slot 6 holds `IT WAS ALL A DREAM`. It is decoded back out of
+Dialogue slot 6 holds `NO REFUNDS ON AURA`. It is decoded back out of
 the ROM bytes by `meme_deploy.decode_dialogue()` during certification, so it
 cannot be claimed without actually being in the cartridge.
 
