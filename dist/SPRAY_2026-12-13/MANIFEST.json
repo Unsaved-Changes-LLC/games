@@ -1,0 +1,55 @@
+{
+ "game_name": "SPRAY",
+ "title": "SPRAY",
+ "reality": "spray-spray-and-pray",
+ "seed": "spray-and-pray",
+ "trope": "evil_emperor",
+ "mutation": "the micromanager",
+ "premise": "The antagonist does not conquer. They audit. They win by requesting documentation of your inventory and disputing your workflow.",
+ "easter_egg": "TOUCH GRASS TO SAVE",
+ "framing": "DEVELOPER CUT",
+ "acts": [
+  {
+   "act": 0,
+   "name": "THE STANDARD LIAR",
+   "beat": "present the premise straight: The antagonist does not conquer. They audit. They win by requesting documentation of your inventory and disputing your workflow."
+  },
+  {
+   "act": 1,
+   "name": "THE CRACKS",
+   "beat": "the fiction frays: the micromanager"
+  },
+  {
+   "act": 2,
+   "name": "THE COLLAPSE",
+   "beat": "TOUCH GRASS TO SAVE"
+  }
+ ],
+ "sha256": "4871ad74aec462fa4543cb3686d51da2ae9f107de064813c1ebca31a567c77cb",
+ "bytes": 65536,
+ "instructions": 638,
+ "spec": "evil_emperor",
+ "mechanism": "mode-0 tile map + OBJ layer + flag-gated entity links",
+ "market_trigger": "Evil Emperor",
+ "trend": "evil_emperor",
+ "ip_seed": "6b1d76409f994520dda9ab5b",
+ "tier": 4.0,
+ "verdict": "SHIPPABLE",
+ "sentinel": {
+  "sentinel": "PASS",
+  "seeds": 6,
+  "game_overs": 6,
+  "frames": 800,
+  "stray_faults": 0,
+  "max_state": 2,
+  "failure_rate": 1.0
+ },
+ "variant_seal": "d4556207312640439cffa5b802c47d43e060a49bd010021cfc56a6ebd636fa7a",
+ "asset_provenance": [
+  "generated"
+ ],
+ "palette_custom": true,
+ "tileset_custom": true,
+ "text_custom": true,
+ "level_plan_custom": true
+}
