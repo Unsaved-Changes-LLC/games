@@ -1,4 +1,4 @@
-# reference-5bffd190
+# reference-e22697cf
 
 **LOST GBA PROTOTYPE** - a machine-generated
 cartridge from the LULZ-GENESIS MemeSynthesizer, certified by the LULZ-SENTRY
@@ -13,8 +13,8 @@ offsets or the tests.
 | market trigger | None |
 | mechanic spec | high_stakes_speed |
 | mechanism | sub-pixel acceleration coefficients + screen-shake interrupt |
-| sha256 | `5bffd1902e4196702632c8c21ffb30ec7fe474e7a10db8839993df708cab78d2` |
-| bytes | 65536 |
+| sha256 | `e22697cfe667279508dcb348e945bec9cc23220feb0a688d0a4c6cf34c2b1bf4` |
+| bytes | 33554432 |
 | instructions/frame | 659 |
 | variant seal | `None` |
 | sentry verdict | SHIPPABLE |
