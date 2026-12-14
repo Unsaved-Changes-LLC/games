@@ -2,8 +2,8 @@
  "trend": "high stakes speed",
  "spec": "high_stakes_speed",
  "mechanism": "sub-pixel acceleration coefficients + screen-shake interrupt",
- "sha256": "5bffd1902e4196702632c8c21ffb30ec7fe474e7a10db8839993df708cab78d2",
- "bytes": 65536,
+ "sha256": "e22697cfe667279508dcb348e945bec9cc23220feb0a688d0a4c6cf34c2b1bf4",
+ "bytes": 33554432,
  "instructions": 659,
  "victory_frame": 215,
  "flags": 7,
@@ -20,32 +20,32 @@
  "reality": "reference",
  "publish": {
   "repo": "Unsaved-Changes-LLC/games",
-  "slug": "reference-5bffd190",
+  "slug": "reference-e22697cf",
   "files": [
    {
     "path": "dist/REFERENCE_2026-12-14/game.gba",
     "status": "CREATED",
-    "sha": "96617a1e89d710bcd40f6992155836c9592e6cd7"
+    "sha": "4d261dea062f1ffaf3453cae169b50bdfead46cb"
    },
    {
     "path": "dist/REFERENCE_2026-12-14/MANIFEST.json",
     "status": "CREATED",
-    "sha": "564ca7fe26c06fb0fcec6bb1259b10d9e9b868ce"
+    "sha": "69365ca13fbf0ae96a4c0ea95fd50fa2fe82c802"
    },
    {
     "path": "dist/REFERENCE_2026-12-14/README.md",
     "status": "CREATED",
-    "sha": "d09264766dba74efebe001c9fd6f81fd99a877b4"
+    "sha": "647cfa5af5c984e491fde82eb1f336d41a07ba37"
    }
   ],
   "repo_created": false,
   "dist_path": "dist/REFERENCE_2026-12-14",
-  "remote_sha256": "5bffd1902e4196702632c8c21ffb30ec7fe474e7a10db8839993df708cab78d2",
-  "bytes_match": true,
-  "remote_bytes": 65536,
+  "remote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "bytes_match": false,
+  "remote_bytes": 0,
   "commit_url": "https://github.com/Unsaved-Changes-LLC/games/blob/main/dist/REFERENCE_2026-12-14/game.gba",
-  "verdict": "PUBLISHED"
+  "verdict": "PUBLISH_FAILED"
  },
- "elapsed_s": 6.4,
+ "elapsed_s": 9.6,
  "game_name": "LULZ-GENESIS"
 }
